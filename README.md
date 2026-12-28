@@ -3,6 +3,10 @@
 </div>
 
 # THE-FREUD-ARCHIVE
+
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 ### İnsan Zihninin Derinlikler Psikolojisi ve Bilinçdışının Ontolojisi
 
 > "Kendi içimize inmek, dünyanın en tehlikeli yolculuğudur. Çünkü orada, yüzleşmekten en çok korktuğumuz canavarla; yani hiçbir sansürden geçmemiş ilkel doğamızla karşılaşırız."
